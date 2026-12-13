@@ -79,10 +79,16 @@ setup(
     ],
 
     extras_require={
-        ':python_version>="3.5.2"': [
+        ':python_version>="3.5.2" and python_version<"3.14"': [
             'aiohttp==3.8.6',
             'aiodns==1.1.1',
             'yarl==1.1.0',
+        ],
+        ':python_version>="3.14"': [
+            'aiohttp==3.14.5',
+            'aiodns==4.0.0',
+            'pycares==5.2.1',
+            'yarl==1.25.1',
         ],
         'qa': [
             'flake8==3.7.9'
