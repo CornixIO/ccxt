@@ -86,7 +86,8 @@ setup(
         ],
         ':python_version>="3.14"': [
             'aiohttp==3.14.5',
-            'aiodns==3.5.0',
+            'aiodns==4.0.0',
+            'pycares==5.2.1',
             'yarl==1.25.1',
         ],
         'qa': [
